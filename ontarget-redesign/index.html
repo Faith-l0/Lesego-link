@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>On Target | Shooting Range & Academy</title>
+    <meta
+      name="description"
+      content="On Target is a premium shooting range and training academy offering safe, modern lanes, firearm instruction, and memberships."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              iron: {
+                950: '#090b10',
+                900: '#11151b',
+                800: '#1a2029',
+                700: '#2b3642',
+                600: '#3d4b5d',
+                accent: '#f97316',
+                accentDark: '#ea580c',
+                sand: '#e7d7bf',
+              },
+            },
+            boxShadow: {
+              glow: '0 0 0 1px rgba(249,115,22,0.3), 0 24px 80px rgba(249,115,22,0.18)',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html { scroll-behavior: smooth; }
+      body {
+        background: #090b10;
+        color: #f8fafc;
+      }
+      .hero-bg {
+        background-image: linear-gradient(120deg, rgba(9,11,16,0.84), rgba(9,11,16,0.56)),
+          url('images/more_outdoor.jpg');
+        background-size: cover;
+        background-position: center;
+      }
+      .grid-pattern {
+        background-image:
+          linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+        background-size: 28px 28px;
+      }
+      .eyebrow {
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body class="font-sans antialiased">
+    <div class="bg-iron-900 text-sm text-slate-300 border-b border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+        <div class="flex items-center gap-2">
+          <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+          <span>Certified range officers • Private lane rentals • Safe, modern facility</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-4">
+          <span>Mon–Sat: 9:00–18:00</span>
+          <span>Open to members & public</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-iron-950/85 backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+        <a href="#top" class="flex items-center gap-3">
+          <img src="images/logo.png" alt="On Target logo" class="h-11 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden h-11 w-11 items-center justify-center rounded-full border border-orange-500/40 bg-orange-500/10 text-xl text-orange-400 sm:flex" style="display:none;">O</div>
+          <div class="hidden sm:block">
+            <div class="text-lg font-black tracking-[0.18em] text-white">ON TARGET</div>
+            <div class="text-[10px] uppercase tracking-[0.28em] text-slate-400">Shooting Range & Academy</div>
+          </div>
+        </a>
+
+        <nav class="hidden items-center gap-8 text-sm font-medium text-slate-300 md:flex">
+          <a href="#ranges" class="transition hover:text-orange-400">Ranges</a>
+          <a href="#training" class="transition hover:text-orange-400">Training</a>
+          <a href="#memberships" class="transition hover:text-orange-400">Memberships</a>
+          <a href="#reviews" class="transition hover:text-orange-400">Reviews</a>
+          <a href="#contact" class="transition hover:text-orange-400">Contact</a>
+        </nav>
+
+        <div class="hidden items-center gap-3 md:flex">
+          <a href="tel:+15551234567" class="rounded-full border border-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-200 transition hover:border-orange-400 hover:text-orange-400">Call us</a>
+          <a href="#contact" class="rounded-full bg-orange-500 px-5 py-2.5 text-xs font-bold uppercase tracking-[0.2em] text-white transition hover:bg-orange-600">Book now</a>
+        </div>
+
+        <button id="menuButton" class="rounded-lg border border-white/10 p-2 text-slate-200 md:hidden" aria-label="Open menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="hidden border-t border-white/10 bg-iron-900 px-4 py-4 md:hidden">
+        <div class="flex flex-col gap-4 text-sm text-slate-300">
+          <a href="#ranges" class="transition hover:text-orange-400">Ranges</a>
+          <a href="#training" class="transition hover:text-orange-400">Training</a>
+          <a href="#memberships" class="transition hover:text-orange-400">Memberships</a>
+          <a href="#reviews" class="transition hover:text-orange-400">Reviews</a>
+          <a href="#contact" class="transition hover:text-orange-400">Contact</a>
+          <a href="#contact" class="mt-2 rounded-full bg-orange-500 px-4 py-3 text-center text-xs font-bold uppercase tracking-[0.2em] text-white">Book now</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-bg relative isolate overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-iron-950/85 via-iron-950/55 to-transparent"></div>
+        <div class="relative mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[1.25fr_0.75fr] lg:px-8 lg:py-28">
+          <div class="max-w-2xl">
+            <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-orange-200">
+              <span class="h-2 w-2 rounded-full bg-orange-400"></span>
+              Premium gun range & training
+            </div>
+            <h1 class="text-4xl font-black leading-tight text-white sm:text-5xl lg:text-6xl">
+              Precision practice. Real confidence.
+            </h1>
+            <p class="mt-6 max-w-xl text-lg leading-8 text-slate-200">
+              Safely sharpen your aim with state-of-the-art lanes, certified instruction, and a club environment built for serious shooters.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+              <a href="#contact" class="rounded-full bg-orange-500 px-7 py-3.5 text-center text-sm font-bold uppercase tracking-[0.2em] text-white transition hover:bg-orange-600">Reserve a lane</a>
+              <a href="#training" class="rounded-full border border-white/15 bg-white/5 px-7 py-3.5 text-center text-sm font-bold uppercase tracking-[0.2em] text-white transition hover:border-orange-400 hover:text-orange-300">Book training</a>
+            </div>
+
+            <div class="mt-10 grid max-w-xl grid-cols-3 gap-6 border-t border-white/10 pt-8">
+              <div>
+                <div class="text-2xl font-black text-white">25+</div>
+                <p class="mt-1 text-xs uppercase tracking-[0.2em] text-slate-400">lane bays</p>
+              </div>
+              <div>
+                <div class="text-2xl font-black text-white">12k+</div>
+                <p class="mt-1 text-xs uppercase tracking-[0.2em] text-slate-400">shots logged</p>
+              </div>
+              <div>
+                <div class="text-2xl font-black text-white">4.9</div>
+                <p class="mt-1 text-xs uppercase tracking-[0.2em] text-slate-400">average review</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative mx-auto w-full max-w-md">
+            <div class="rounded-3xl border border-white/10 bg-slate-950/70 p-5 shadow-glow backdrop-blur-md">
+              <p class="text-xs uppercase tracking-[0.28em] text-orange-300">This week’s availability</p>
+              <div class="mt-6 space-y-4 text-sm text-slate-200">
+                <div class="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
+                  <div>
+                    <div class="font-semibold text-white">Open lane</div>
+                    <div class="text-xs text-slate-400">Today • 3:30 PM</div>
+                  </div>
+                  <span class="rounded-full bg-emerald-500/15 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-emerald-300">Available</span>
+                </div>
+                <div class="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
+                  <div>
+                    <div class="font-semibold text-white">Private coaching</div>
+                    <div class="text-xs text-slate-400">Today • 5:15 PM</div>
+                  </div>
+                  <span class="rounded-full bg-orange-500/15 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Booked</span>
+                </div>
+                <div class="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
+                  <div>
+                    <div class="font-semibold text-white">Beginner course</div>
+                    <div class="text-xs text-slate-400">Saturday • 9:00 AM</div>
+                  </div>
+                  <span class="rounded-full bg-amber-500/15 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-amber-300">2 seats left</span>
+                </div>
+              </div>
+              <div class="mt-6 rounded-2xl bg-gradient-to-r from-orange-500 to-orange-600 p-[1px]">
+                <div class="rounded-2xl bg-iron-950 px-4 py-3 text-center">
+                  <span class="text-xs uppercase tracking-[0.2em] text-orange-300">From</span>
+                  <div class="mt-1 text-3xl font-black text-white">R399</div>
+                  <div class="text-xs uppercase tracking-[0.2em] text-slate-400">per lane hour</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ranges" class="grid-pattern border-y border-white/10 bg-iron-900/80 py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 max-w-2xl">
+            <p class="eyebrow text-sm text-orange-300">The range</p>
+            <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Built for safe shooting, serious practice, and comfortable sessions.</h2>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-3">
+            <article class="group overflow-hidden rounded-3xl border border-white/10 bg-slate-950/60 transition hover:border-orange-400/40 hover:-translate-y-1">
+              <img src="images/outdoors.png" alt="Outdoor firing range" class="h-64 w-full object-cover" />
+              <div class="p-6">
+                <div class="mb-3 inline-flex rounded-full bg-orange-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Premium lanes</div>
+                <h3 class="text-2xl font-bold text-white">Outdoor bays</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-300">Long-view lanes with responsive target systems, dedicated safety protocols, and an open-air setup for rifle and handgun practice.</p>
+              </div>
+            </article>
+
+            <article class="group overflow-hidden rounded-3xl border border-white/10 bg-slate-950/60 transition hover:border-orange-400/40 hover:-translate-y-1">
+              <img src="images/staffassistance.png" alt="Staff helping a shooter" class="h-64 w-full object-cover" />
+              <div class="p-6">
+                <div class="mb-3 inline-flex rounded-full bg-orange-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Private sessions</div>
+                <h3 class="text-2xl font-bold text-white">Coaching bays</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-300">One-on-one instruction, warm-up drills, and expert guidance for better form, faster sight alignment, and safer handling.</p>
+              </div>
+            </article>
+
+            <article class="group overflow-hidden rounded-3xl border border-white/10 bg-slate-950/60 transition hover:border-orange-400/40 hover:-translate-y-1">
+              <img src="images/more_outdoor.jpg" alt="Clubroom and picking up gear" class="h-64 w-full object-cover bg-slate-900" />
+              <div class="p-6">
+                <div class="mb-3 inline-flex rounded-full bg-orange-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Members club</div>
+                <h3 class="text-2xl font-bold text-white">Training lounge</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-300">Ammo, gear, and safety reviews in a relaxed lounge before or after your session with access to club instructors.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="training" class="bg-iron-950 py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 max-w-2xl">
+            <p class="eyebrow text-sm text-orange-300">Training</p>
+            <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Courses for every level, from first-time shooters to advanced marksmen.</h2>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            <div class="rounded-3xl border border-white/10 bg-iron-900 p-6">
+              <div class="mb-4 inline-flex rounded-full border border-orange-500/20 bg-orange-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Level 1</div>
+              <h3 class="text-xl font-bold text-white">First-time basics</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Fundamentals of firearm safety, grip, stance, and the essentials for confident, controlled shooting.</p>
+              <div class="mt-6 text-sm font-semibold text-orange-300">R890</div>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-iron-900 p-6">
+              <div class="mb-4 inline-flex rounded-full border border-orange-500/20 bg-orange-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Level 2</div>
+              <h3 class="text-xl font-bold text-white">Concealed carry</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Advanced handling, decision-making, safe carry habits, and live-fire drills tailored for practical self-defense.</p>
+              <div class="mt-6 text-sm font-semibold text-orange-300">R1,490</div>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-iron-900 p-6">
+              <div class="mb-4 inline-flex rounded-full border border-orange-500/20 bg-orange-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Level 3</div>
+              <h3 class="text-xl font-bold text-white">Precision drills</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Sight alignment, target transitions, recoil control, and confidence-building routines for better consistency.</p>
+              <div class="mt-6 text-sm font-semibold text-orange-300">R1,790</div>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-iron-900 p-6">
+              <div class="mb-4 inline-flex rounded-full border border-orange-500/20 bg-orange-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-300">Private</div>
+              <h3 class="text-xl font-bold text-white">One-on-one coaching</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Custom guidance for improving shooting technique, building discipline, and getting the most from every range session.</p>
+              <div class="mt-6 text-sm font-semibold text-orange-300">From R1,200</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="memberships" class="bg-iron-900 py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 max-w-2xl">
+            <p class="eyebrow text-sm text-orange-300">Memberships</p>
+            <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Flexible options for regular shooters and dedicated athletes.</h2>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-3">
+            <div class="rounded-3xl border border-white/10 bg-iron-950 p-7">
+              <p class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">Starter</p>
+              <div class="mt-5 flex items-end gap-2">
+                <span class="text-4xl font-black text-white">R499</span>
+                <span class="pb-1 text-sm text-slate-400">/ mo</span>
+              </div>
+              <ul class="mt-6 space-y-3 text-sm text-slate-300">
+                <li>• 2 lane hours per month</li>
+                <li>• Member pricing on training</li>
+                <li>• Range access on weekdays</li>
+              </ul>
+              <a href="#contact" class="mt-8 inline-flex rounded-full border border-white/10 px-5 py-3 text-xs font-bold uppercase tracking-[0.2em] text-white hover:border-orange-400 hover:text-orange-300">Join starter</a>
+            </div>
+
+            <div class="rounded-3xl border border-orange-500/40 bg-gradient-to-b from-orange-500/10 to-transparent p-7 shadow-glow">
+              <div class="inline-flex rounded-full bg-orange-500 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-white">Popular</div>
+              <p class="mt-5 text-sm font-semibold uppercase tracking-[0.2em] text-slate-300">Performance</p>
+              <div class="mt-5 flex items-end gap-2">
+                <span class="text-4xl font-black text-white">R1,499</span>
+                <span class="pb-1 text-sm text-slate-400">/ mo</span>
+              </div>
+              <ul class="mt-6 space-y-3 text-sm text-slate-200">
+                <li>• Unlimited lane access</li>
+                <li>• 1 coaching session included</li>
+                <li>• Priority booking for classes</li>
+              </ul>
+              <a href="#contact" class="mt-8 inline-flex rounded-full bg-orange-500 px-5 py-3 text-xs font-bold uppercase tracking-[0.2em] text-white hover:bg-orange-600">Join performance</a>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-iron-950 p-7">
+              <p class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">Elite</p>
+              <div class="mt-5 flex items-end gap-2">
+                <span class="text-4xl font-black text-white">R2,999</span>
+                <span class="pb-1 text-sm text-slate-400">/ mo</span>
+              </div>
+              <ul class="mt-6 space-y-3 text-sm text-slate-300">
+                <li>• Unlimited premium access</li>
+                <li>• Private session discounts</li>
+                <li>• VIP event invitations</li>
+              </ul>
+              <a href="#contact" class="mt-8 inline-flex rounded-full border border-white/10 px-5 py-3 text-xs font-bold uppercase tracking-[0.2em] text-white hover:border-orange-400 hover:text-orange-300">Join elite</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="bg-iron-950 py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 max-w-2xl">
+            <p class="eyebrow text-sm text-orange-300">Member reviews</p>
+            <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Trusted by new shooters and experienced marksmen alike.</h2>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-3">
+            <blockquote class="rounded-3xl border border-white/10 bg-iron-900 p-6">
+              <div class="mb-4 text-orange-400">★★★★★</div>
+              <p class="text-sm leading-7 text-slate-200">“The staff were professional, calm, and incredibly helpful. The range was clean, the equipment was well maintained, and the coaching session immediately improved my technique.”</p>
+              <footer class="mt-6 border-t border-white/10 pt-4 text-sm text-slate-400">— Daniel M.</footer>
+            </blockquote>
+
+            <blockquote class="rounded-3xl border border-white/10 bg-iron-900 p-6">
+              <div class="mb-4 text-orange-400">★★★★★</div>
+              <p class="text-sm leading-7 text-slate-200">“I booked a beginner course and it was excellent. Everything was explained clearly and the instructors made the experience both safe and enjoyable.”</p>
+              <footer class="mt-6 border-t border-white/10 pt-4 text-sm text-slate-400">— Rachel T.</footer>
+            </blockquote>
+
+            <blockquote class="rounded-3xl border border-white/10 bg-iron-900 p-6">
+              <div class="mb-4 text-orange-400">★★★★★</div>
+              <p class="text-sm leading-7 text-slate-200">“The premium membership is worth it. Better lane access, excellent customer service, and a community that takes safety seriously without feeling rigid.”</p>
+              <footer class="mt-6 border-t border-white/10 pt-4 text-sm text-slate-400">— Marcus V.</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="border-t border-white/10 bg-iron-900 py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-[1fr_1.1fr]">
+            <div>
+              <p class="eyebrow text-sm text-orange-300">Visit us</p>
+              <h2 class="mt-3 text-3xl font-black text-white sm:text-4xl">Plan your next range session.</h2>
+              <div class="mt-8 space-y-5 text-slate-300">
+                <div class="flex items-start gap-4">
+                  <div class="mt-1 flex h-10 w-10 items-center justify-center rounded-full bg-orange-500/10 text-orange-300">📍</div>
+                  <div>
+                    <div class="font-semibold text-white">Location</div>
+                    <div>George, Garden Route, Western Cape</div>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <div class="mt-1 flex h-10 w-10 items-center justify-center rounded-full bg-orange-500/10 text-orange-300">☎</div>
+                  <div>
+                    <div class="font-semibold text-white">Call</div>
+                    <div>+27 44 874 0000</div>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <div class="mt-1 flex h-10 w-10 items-center justify-center rounded-full bg-orange-500/10 text-orange-300">✉</div>
+                  <div>
+                    <div class="font-semibold text-white">Email</div>
+                    <div>info@ontarget.co.za</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-iron-950 p-6 sm:p-8">
+              <form class="space-y-5">
+                <div class="grid gap-5 sm:grid-cols-2">
+                  <label class="block">
+                    <span class="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">Name</span>
+                    <input type="text" placeholder="Your name" class="w-full rounded-2xl border border-white/10 bg-iron-900 px-4 py-3 text-white placeholder:text-slate-500 focus:border-orange-400 focus:outline-none" />
+                  </label>
+                  <label class="block">
+                    <span class="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">Email</span>
+                    <input type="email" placeholder="you@example.com" class="w-full rounded-2xl border border-white/10 bg-iron-900 px-4 py-3 text-white placeholder:text-slate-500 focus:border-orange-400 focus:outline-none" />
+                  </label>
+                </div>
+                <label class="block">
+                  <span class="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">Service</span>
+                  <select class="w-full rounded-2xl border border-white/10 bg-iron-900 px-4 py-3 text-white focus:border-orange-400 focus:outline-none">
+                    <option>Lane rental</option>
+                    <option>Beginner class</option>
+                    <option>Private coaching</option>
+                    <option>Membership inquiry</option>
+                  </select>
+                </label>
+                <label class="block">
+                  <span class="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">Message</span>
+                  <textarea rows="5" placeholder="Tell us what you’re looking for..." class="w-full rounded-2xl border border-white/10 bg-iron-900 px-4 py-3 text-white placeholder:text-slate-500 focus:border-orange-400 focus:outline-none"></textarea>
+                </label>
+                <button type="button" class="rounded-full bg-orange-500 px-6 py-3 text-xs font-bold uppercase tracking-[0.2em] text-white transition hover:bg-orange-600">Send request</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-iron-950 py-8">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-sm text-slate-400 sm:flex-row sm:px-6 lg:px-8">
+        <div>© 2026 On Target. Precision practice, professionally run.</div>
+        <div class="flex items-center gap-5">
+          <a href="#ranges" class="hover:text-orange-300">Ranges</a>
+          <a href="#training" class="hover:text-orange-300">Training</a>
+          <a href="#contact" class="hover:text-orange-300">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuButton = document.getElementById('menuButton');
+      const mobileMenu = document.getElementById('mobileMenu');
+
+      menuButton.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Software engineering portfolio for Faith (Lesego), seeking internships and employment opportunities in software engineering." />
+  <meta property="og:title" content="Lesego | Software Engineering Portfolio" />
+  <meta property="og:description" content="Software engineering portfolio and internship-ready profile for Faith (Lesego)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.lesego.dev/" />
+  <link rel="canonical" href="https://www.lesego.dev/" />
+  <title>Lesego | Software Engineering Portfolio</title>
+  
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif), Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Modular Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Ambient Sparkle Particle Canvas -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Sticky Frosted Header -->
+  <header class="glass-nav">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="sparkle-icon">✦</span> lesego<span class="accent-dot">.dev</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Tech Bag</a>
+        <a href="#projects">Creations</a>
+        <a href="#timeline">Journey</a>
+        <a href="#contact" class="nav-cta">Say Hello</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      <div class="status-badge pulse-badge">
+        <span class="status-dot"></span> Seeking Software Engineering Internships 🌸
+      </div>
+      <h1 class="hero-title">
+        Crafting <span class="gradient-text italic">elegant logic</span> &amp; resilient software architectures.
+      </h1>
+      <p class="hero-subtitle">
+        Hi, I'm <strong class="name-highlight">Faith (Lesego)</strong>. A software engineering student building clean object-oriented systems, scalable REST APIs, and delightful digital experiences with Python, Java, and modern web tools.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-sparkles"></i> Explore My Work
+        </a>
+        <a href="#contact" class="btn btn-glass">
+          <i class="fa-regular fa-paper-plane"></i> Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-container">
+    <div class="glass-card about-card">
+      <div class="about-grid">
+        <div class="about-avatar-wrapper">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <span class="avatar-emoji">✨</span>
+            </div>
+          </div>
+          <div class="aesthetic-tag">Curious &amp; Detail-Oriented</div>
+        </div>
+        <div class="about-text">
+          <span class="section-sub">A little backstory</span>
+          <h2 class="section-heading">Engineering with empathy, structure, and aesthetic precision.</h2>
+          <p>
+            I treat code like architecture—it should be functionally sound, thoroughly tested, and beautifully organized. My journey spans backend logic (FastAPI, SQLite, multi-threaded client-server sockets in Java) through to responsive frontend experiences.
+          </p>
+          <div class="quick-facts-row">
+            <div class="fact-pill"><i class="fa-solid fa-heart"></i> TDD &amp; Clean Code</div>
+            <div class="fact-pill"><i class="fa-solid fa-mug-hot"></i> Tea &amp; Deep Focus</div>
+            <div class="fact-pill"><i class="fa-solid fa-wand-magic-sparkles"></i> Systems Thinker</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Makeup Bag / Skills -->
+  <section id="skills" class="section-container">
+    <div class="section-header text-center">
+      <span class="section-sub">The Toolkit</span>
+      <h2 class="section-heading">My Curated Tech Essentials 🩰</h2>
+      <p class="section-lead">The tools and frameworks I use to transform raw concepts into resilient software.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card glass-card">
+        <div class="skill-header">
+          <span class="skill-icon-wrap"><i class="fa-brands fa-python"></i></span>
+          <h3>Python &amp; Backends</h3>
+        </div>
+        <p>Object-oriented programming, TDD, recursive algorithms, FastAPI REST services, and SQLite database modeling.</p>
+        <div class="skill-tags">
+          <span>Python 3</span>
+          <span>FastAPI</span>
+          <span>SQLAlchemy</span>
+          <span>Pytest</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card">
+        <div class="skill-header">
+          <span class="skill-icon-wrap"><i class="fa-brands fa-java"></i></span>
+          <h3>Java &amp; OOP Systems</h3>
+        </div>
+        <p>Polymorphism, multi-tier architectures, client-server socket programming, Maven build pipelines, and JUnit 5.</p>
+        <div class="skill-tags">
+          <span>Java 17+</span>
+          <span>Maven</span>
+          <span>JUnit 5</span>
+          <span>Sockets &amp; JDBC</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card">
+        <div class="skill-header">
+          <span class="skill-icon-wrap"><i class="fa-solid fa-code"></i></span>
+          <h3>Web &amp; UI Engineering</h3>
+        </div>
+        <p>Responsive semantic layouts, CSS modern architectures (Glassmorphism, Flexbox, Grid), and interactive JavaScript.</p>
+        <div class="skill-tags">
+          <span>HTML5 / CSS3</span>
+          <span>JavaScript ES6+</span>
+          <span>Tailwind</span>
+          <span>Responsive UI</span>
+        </div>
+      </div>
+
+      <div class="skill-card glass-card">
+        <div class="skill-header">
+          <span class="skill-icon-wrap"><i class="fa-solid fa-laptop-code"></i></span>
+          <h3>Developer Workflow</h3>
+        </div>
+        <p>Agile sprint team collaboration, Git workflows (branching, PRs, code reviews), and Linux terminal environments.</p>
+        <div class="skill-tags">
+          <span>Git / GitHub</span>
+          <span>GitLab CI</span>
+          <span>Agile / Scrum</span>
+          <span>Linux CLI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section-container">
+    <div class="section-header text-center">
+      <span class="section-sub">Handcrafted Projects</span>
+      <h2 class="section-heading">Featured Creations 🪞</h2>
+      <p class="section-lead">A snapshot of systems, simulators, and APIs built with care.</p>
+      
+      <!-- Filter buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="java">Java</button>
+        <button class="filter-btn" data-filter="web">Web &amp; APIs</button>
+      </div>
+    </div>
+
+    <div class="projects-grid" id="projects-grid">
+      <!-- Project 1: Java Robot World -->
+      <div class="project-card glass-card" data-category="java">
+        <div class="project-header">
+          <span class="project-tag java-tag">Java • Networking</span>
+          <span class="project-num">01</span>
+        </div>
+        <h3 class="project-title">Robot World Game Engine</h3>
+        <p class="project-desc">
+          Multi-threaded client-server game engine built with Java sockets and JDBC. Implements collision detection, damage mechanics, and persistence.
+        </p>
+        <div class="project-tech-stack">
+          <span>Java</span>
+          <span>Sockets</span>
+          <span>SQLite</span>
+          <span>JUnit</span>
+        </div>
+        <div class="project-footer">
+          <button class="view-details-btn" data-project="robot-world">View Technical Breakdown →</button>
+        </div>
+      </div>
+
+      <!-- Project 2: FastAPI Expense Tracker -->
+      <div class="project-card glass-card" data-category="python web">
+        <div class="project-header">
+          <span class="project-tag python-tag">Python • REST API</span>
+          <span class="project-num">02</span>
+        </div>
+        <h3 class="project-title">Expense Intelligence API</h3>
+        <p class="project-desc">
+          RESTful microservice constructed with FastAPI and SQLAlchemy for tracking multi-category budgets, complete with automated test suites.
+        </p>
+        <div class="project-tech-stack">
+          <span>FastAPI</span>
+          <span>SQLAlchemy</span>
+          <span>SQLite</span>
+          <span>Pytest</span>
+        </div>
+        <div class="project-footer">
+          <button class="view-details-btn" data-project="expense-tracker">View Technical Breakdown →</button>
+        </div>
+      </div>
+
+      <!-- Project 3: Mars Rover Simulator -->
+      <div class="project-card glass-card" data-category="python">
+        <div class="project-header">
+          <span class="project-tag python-tag">Python • Logic</span>
+          <span class="project-num">03</span>
+        </div>
+        <h3 class="project-title">Autonomous Mars Rover Simulator</h3>
+        <p class="project-desc">
+          Clean OOP navigation simulator executing coordinate-based instructions with obstacle collision detection and circular grid wraparound rules.
+        </p>
+        <div class="project-tech-stack">
+          <span>Python</span>
+          <span>TDD</span>
+          <span>OOP</span>
+          <span>File Parsing</span>
+        </div>
+        <div class="project-footer">
+          <button class="view-details-btn" data-project="mars-rover">View Technical Breakdown →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey / Education Timeline -->
+  <section id="timeline" class="section-container">
+    <div class="section-header text-center">
+      <span class="section-sub">Milestones</span>
+      <h2 class="section-heading">The Journey So Far 🩰</h2>
+    </div>
+
+    <div class="timeline-wrapper">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-card glass-card">
+          <span class="timeline-date">2025 – Present</span>
+          <h4>Software Development Curriculum</h4>
+          <span class="timeline-sub">WeThinkCode_ • Full-time Candidate</span>
+          <p>
+            Immersive peer-led software engineering program focusing on enterprise Java, Python, data structures, algorithms, test-driven development, and collaborative code reviews.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-card glass-card">
+          <span class="timeline-date">Spring 2026</span>
+          <h4>Distributed Systems Architecture</h4>
+          <span class="timeline-sub">Collaborative Engineering Project</span>
+          <p>
+            Architected and tested modular, load-shedding resilient data messaging services and unit tests with cross-functional team members.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-container">
+    <div class="glass-card contact-card text-center">
+      <span class="section-sub">Let's Connect</span>
+      <h2 class="section-heading">Open for Internship Opportunities 💌</h2>
+      <p class="contact-lead">
+        I'm actively seeking software engineering internship roles. Whether you have a position open, want to discuss a project, or just say hi, my inbox is always open!
+      </p>
+
+      <form id="contact-form" class="contact-form">
+        <div class="form-row">
+          <input type="text" id="sender-name" placeholder="Your Name" required class="glass-input">
+          <input type="email" id="sender-email" placeholder="Your Email" required class="glass-input">
+        </div>
+        <textarea id="sender-message" placeholder="Your Message or Internship Details..." rows="4" required class="glass-input"></textarea>
+        <button type="submit" class="btn btn-primary btn-submit">
+          <span>Send Message</span> <i class="fa-regular fa-paper-plane"></i>
+        </button>
+      </form>
+      <div id="form-feedback" class="form-feedback-msg"></div>
+    </div>
+
+    <div class="share-panel glass-card">
+      <div class="share-copy">
+        <span class="section-sub">Permanent portfolio link</span>
+        <h3>Easy to share for internships and jobs</h3>
+        <div class="portfolio-link-box">
+          <span id="portfolio-link"></span>https://www.lesego.dev/</span>
+          <button type="button" id="copy-link-btn" class="btn btn-glass btn-small">Copy</button>
+        </div>
+      </div>
+
+      <div class="qr-block">
+        <img id="portfolio-qr" src="" alt="QR code for the portfolio website" />
+        <a id="open-link-btn" href="https://www.lesego.dev/" class="btn btn-primary btn-small" target="_blank" rel="noopener noreferrer">Open Link</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal Popup -->
+  <div id="project-modal" class="modal-backdrop">
+    <div class="modal-card glass-card">
+      <button class="modal-close-btn" id="modal-close">&times;</button>
+      <div id="modal-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Designed &amp; coded with soft pastel logic by <strong>Faith (Lesego)</strong> 🌸</p>
+  </footer>
+
+  <!-- Modular JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
